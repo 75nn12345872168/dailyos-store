@@ -1,0 +1,27 @@
+{
+  "id": "/spendsnap",
+  "name": "SpendSnap — Daily Expenses",
+  "short_name": "SpendSnap",
+  "description": "Fast daily expense tracking with receipt scanning, automatic categories, and monthly charts.",
+  "start_url": "/spendsnap",
+  "scope": "/spendsnap",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#10B981",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/spendsnap.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/spendsnap.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

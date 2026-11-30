@@ -1,0 +1,27 @@
+{
+  "id": "/habitgrid",
+  "name": "HabitGrid — Habit Tracker",
+  "short_name": "HabitGrid",
+  "description": "Daily habit tracker with GitHub-style contribution heatmaps, custom colors, and streak stats.",
+  "start_url": "/habitgrid",
+  "scope": "/habitgrid",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#7C3AED",
+  "categories": ["lifestyle", "health"],
+  "icons": [
+    {
+      "src": "/icons/habitgrid.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/habitgrid.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

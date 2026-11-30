@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="lvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#lvBg)"/>
+  <!-- Bookmark Ribbon -->
+  <path d="M160 112h192c17.7 0 32 14.3 32 32v256l-128-72-128 72V144c0-17.7 14.3-32 32-32z" fill="#FFFFFF"/>
+  <!-- Chain Link inside Bookmark -->
+  <path d="M236 226l-16 16a24 24 0 0 0 34 34l16-16M276 234l16-16a24 24 0 0 0-34-34l-16 16M236 244l40-40" fill="none" stroke="#0284C7" stroke-width="16" stroke-linecap="round"/>
+</svg>

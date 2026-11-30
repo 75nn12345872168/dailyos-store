@@ -1,0 +1,27 @@
+{
+  "id": "/focusblock",
+  "name": "FocusBlock — Pomodoro Timer",
+  "short_name": "FocusBlock",
+  "description": "Minimalist Pomodoro timer with custom presets, completion chime, daily session log, and streak counter.",
+  "start_url": "/focusblock",
+  "scope": "/focusblock",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#EA580C",
+  "categories": ["productivity"],
+  "icons": [
+    {
+      "src": "/icons/focusblock.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/focusblock.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "/quickvoice",
+  "name": "QuickVoice — Voice Notes",
+  "short_name": "QuickVoice",
+  "description": "Record voice memos, transcribe offline or with OpenAI Whisper, and extract action items.",
+  "start_url": "/quickvoice",
+  "scope": "/quickvoice",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#E11D48",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/quickvoice.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/quickvoice.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

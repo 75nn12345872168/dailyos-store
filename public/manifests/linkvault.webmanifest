@@ -1,0 +1,27 @@
+{
+  "id": "/linkvault",
+  "name": "LinkVault — Bookmarks & Ideas",
+  "short_name": "LinkVault",
+  "description": "Personal bookmark and quick-idea saver with custom tags, instant search, and one-tap launch.",
+  "start_url": "/linkvault",
+  "scope": "/linkvault",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#0284C7",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "/icons/linkvault.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/linkvault.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
